@@ -9,6 +9,10 @@ import medTrackerMedsImg from "@/public/medicationTrackerMedications.png";
 import medTrackerAddImg from "@/public/medicationTrackerAddMedication.png";
 import medTrackerHistoryImg from "@/public/medicationTrackerHistory.png";
 import medTrackerAnalyticsImg from "@/public/medicationTrackerAnalytics.png";
+import medTrackerTrendsImg from "@/public/medicationTrackerAnalyticsTrends.png";
+import medTrackerCustomiseImg from "@/public/medicationTrackerCustomise.png";
+import medTrackerLightImg from "@/public/medicationTrackerLightTheme.png";
+import medTrackerPosterImg from "@/public/medicationTrackerWalkthroughPoster.jpg";
 import snacklessProgrammeImg from "@/public/snacklessProgramme.png";
 import snacklessOnboardingImg from "@/public/snacklessOnboarding.png";
 import snacklessCompletionImg from "@/public/snacklessCompletion.png";
@@ -500,42 +504,67 @@ export const caseStudies: CaseStudy[] = [
       },
       {
         label: "Live demo",
-        href: "https://medication-tracker-jw.vercel.app",
+        href: "https://medication-tracker.jamiewhite.site",
         kind: "live",
       },
     ],
     media: [
       {
         src: medTrackerDashboardImg,
-        alt: "MedTracker dashboard showing My Day schedule, quick-log pills, and today's dose timeline",
+        alt: "MedTracker dashboard showing one dose due with a Log now button, the doses done today, and the doses still to come",
         caption:
-          "Dashboard with quick-log pills, My Day schedule, live time-since counters, and today's dose timeline.",
+          "Today view: what is due now with one-tap Log now, what is done with live time-since counters, and what is still to come.",
       },
       {
         src: medTrackerMedsImg,
-        alt: "MedTracker medications list with dual-colour patterns and supply bars",
+        alt: "MedTracker medications list with colour patterns, supply estimates, and 14-day trend lines",
         caption:
-          "Medication library with dual-colour patterns, last-taken time, and refill-projection supply bars.",
+          "Medication library with dual-colour patterns, last-taken time, days of supply left, and a 14-day adherence sparkline for each one.",
       },
       {
         src: medTrackerAddImg,
-        alt: "MedTracker add medication form with colour picker and pattern selection",
+        alt: "MedTracker add medication form with colour picker and fixed-time schedule",
         caption:
-          "Add-medication form with 10-colour picker, 8 visual patterns, schedule type (scheduled vs PRN), and inventory thresholds.",
+          "Add-medication form with colour and pattern picker, interval, fixed-time or as-needed schedules, and per-medication reminder settings.",
       },
       {
         src: medTrackerHistoryImg,
-        alt: "MedTracker dose history grouped by day with time-since counters",
+        alt: "MedTracker dose history grouped by day with filters",
         caption:
-          "Filterable dose history grouped by day with per-dose time-since counters.",
+          "Dose history grouped by day, filterable by medication, status, date range, notes, and side effects.",
       },
       {
         src: medTrackerAnalyticsImg,
-        alt: "MedTracker analytics with streak, adherence, heatmap, and distribution charts",
+        alt: "MedTracker analytics with insights, day streak, average adherence, and a 90-day activity heatmap",
         caption:
-          "Day-streak, adherence %, activity heatmap, day-of-week, and time-of-day distributions with period selector.",
+          "Analytics overview: plain-language insights, day streak, average adherence, dose volume, and a 90-day activity heatmap.",
+      },
+      {
+        src: medTrackerTrendsImg,
+        alt: "MedTracker analytics showing adherence over time and consistency by weekday",
+        caption:
+          "Adherence over time and consistency by weekday, computed per medication in the user's own timezone.",
+      },
+      {
+        src: medTrackerCustomiseImg,
+        alt: "MedTracker dashboard in customise mode with section controls and layout presets",
+        caption:
+          "Customise mode: reorder or hide dashboard sections on the real page, or apply a layout preset.",
+      },
+      {
+        src: medTrackerLightImg,
+        alt: "MedTracker dashboard in the light theme",
+        caption:
+          "The same dashboard in the light theme, with every colour pairing held to WCAG contrast by tests.",
       },
     ],
+    video: {
+      src: "/medicationTrackerWalkthrough.mp4",
+      poster: medTrackerPosterImg,
+      title: "MedTracker walkthrough video",
+      caption:
+        "A 43-second walkthrough of ten features, rendered from the animated tour on the app's own landing page.",
+    },
     featured: true,
     githubUrl: "https://github.com/JWhite212/medication-tracker",
     metrics: [

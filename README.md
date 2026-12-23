@@ -155,6 +155,6 @@ The site is deployed on **Vercel** with automatic deploys from the `main` branch
 
 - Email: [jamiecs@live.co.uk](mailto:jamiecs@live.co.uk)
 - GitHub: [github.com/JWhite212](https://github.com/JWhite212)
-- LinkedIn: [linkedin.com/in/jamie-white-swe](https://www.linkedin.com/in/jamie-white-swe/)
+- LinkedIn: [linkedin.com/in/jamie-white-swe](https://www.linkedin.com/in/jamie--white/)
 
 Working as a Software and Solutions Engineer and open to roles with more ownership of production systems.

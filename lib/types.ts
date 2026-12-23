@@ -46,6 +46,14 @@ export type CaseStudyMedia = {
   caption: string;
 };
 
+// A self-hosted clip served from /public, shown above the screens gallery.
+export type CaseStudyVideo = {
+  src: string;
+  poster: StaticImageData;
+  title: string;
+  caption: string;
+};
+
 export type TechnicalDecision = {
   title: string;
   detail: string;
@@ -80,6 +88,7 @@ export type CaseStudy = {
   outcome: string[];
   links: CaseStudyLink[];
   media: CaseStudyMedia[];
+  video?: CaseStudyVideo;
   featured: boolean;
   githubUrl?: string;
   architecture?: string[];

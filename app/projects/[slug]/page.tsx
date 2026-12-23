@@ -310,6 +310,36 @@ export default async function ProjectPage({ params }: ProjectPageProps) {
                 </Reveal>
               ) : null}
 
+              {caseStudy.video ? (
+                <section>
+                  <h2 className="font-mono text-[0.7rem] uppercase tracking-[0.3em] text-[var(--accent)]">
+                    <span className="text-[var(--muted)]">[</span> Walkthrough{" "}
+                    <span className="text-[var(--muted)]">]</span>
+                  </h2>
+                  <Reveal>
+                    <figure className="border-brutal mt-5 border-[var(--line-strong)] bg-[var(--surface)] p-3">
+                      {/* preload="none" keeps the clip off the wire until the visitor presses play */}
+                      <video
+                        controls
+                        muted
+                        playsInline
+                        preload="none"
+                        poster={caseStudy.video.poster.src}
+                        aria-label={caseStudy.video.title}
+                        className="aspect-[16/9] w-full border border-[var(--line)] bg-black">
+                        <source
+                          src={caseStudy.video.src}
+                          type="video/mp4"
+                        />
+                      </video>
+                      <figcaption className="mt-3 text-sm leading-7 text-[var(--muted)]">
+                        {caseStudy.video.caption}
+                      </figcaption>
+                    </figure>
+                  </Reveal>
+                </section>
+              ) : null}
+
               {caseStudy.media.length > 1 ? (
                 <section>
                   <h2 className="font-mono text-[0.7rem] uppercase tracking-[0.3em] text-[var(--accent)]">
